@@ -16,8 +16,8 @@ export default function Login() {
         e.preventDefault();
         try{
             const res=await axios.post("http://localhost:9027/auth/Login",formData);
-            alert("Login Successful");
-             localStorage.setItem("userId", res.data.user._id);
+            localStorage.setItem("userId", res.data.user._id);
+            alert("Login Successful");         
             navigate("/Profile")
         }catch(err){
             console.log("Login Failed",err);
